@@ -1,5 +1,5 @@
 // Укажите адрес опубликованного Worker:
-const SEND_ENDPOINT = "https://YOUR-WORKER.workers.dev/api/location";
+const SEND_ENDPOINT = "https://geomail-location.emelaaleska.workers.dev/api/location";
 
 const statusEl = document.getElementById("status");
 const noticeEl = document.getElementById("notice");
